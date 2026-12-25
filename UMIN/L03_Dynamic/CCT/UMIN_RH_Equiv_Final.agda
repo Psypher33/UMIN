@@ -1,4 +1,4 @@
-{-# OPTIONS --cubical --guardedness #-}
+{-# OPTIONS --cubical --guardedness --safe #-}
 
 module UMIN.L03_Dynamic.CCT.UMIN_RH_Equiv_Final (X : Set₀) (V : Set₀) where
 
