@@ -1,4 +1,4 @@
-{-# OPTIONS --cubical --guardedness #-}
+{-# OPTIONS --cubical --guardedness --safe #-}
 module UMIN.L03_Dynamic.CCT.UMIN_RH_Lemma (X : Set₀) (V : Set₀) where
 
 open import Cubical.Foundations.Prelude
